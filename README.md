@@ -50,5 +50,4 @@ Donde el enunciado admite más de una lectura, elegí la siguiente:
 
 ## Declaración de uso de IA
 
-
-Durante el proyecto utilicé herramientas de inteligencia artificial (Chat-GPT 6.2 High), como apoyo para comprender conceptos de Python, desarrollar soluciones, resolver dudas y revisar el código. Todo el codigo lo pique a mano, no he hecho copia y pega, solamente es mi tutor personal privado.
+Para preparar estas katas me he apoyado en Chat-GPT 6.2 High para comprender conceptos, desarrollar soluciones y revisar el código, y he comprobado el resultado.
